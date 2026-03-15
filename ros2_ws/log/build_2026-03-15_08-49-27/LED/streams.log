@@ -1,0 +1,37 @@
+[0.385s] Invoking command in '/ly-rover_ROS2_humble/ros2_ws/src/LED': PYTHONPATH=/ly-rover_ROS2_humble/ros2_ws/build/LED/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/LED build --build-base /ly-rover_ROS2_humble/ros2_ws/build/LED/build install --record /ly-rover_ROS2_humble/ros2_ws/build/LED/install.log --single-version-externally-managed install_data
+[0.504s] running egg_info
+[0.505s] creating ../../build/LED/LED.egg-info
+[0.505s] writing ../../build/LED/LED.egg-info/PKG-INFO
+[0.505s] writing dependency_links to ../../build/LED/LED.egg-info/dependency_links.txt
+[0.505s] writing entry points to ../../build/LED/LED.egg-info/entry_points.txt
+[0.505s] writing requirements to ../../build/LED/LED.egg-info/requires.txt
+[0.505s] writing top-level names to ../../build/LED/LED.egg-info/top_level.txt
+[0.505s] writing manifest file '../../build/LED/LED.egg-info/SOURCES.txt'
+[0.507s] reading manifest file '../../build/LED/LED.egg-info/SOURCES.txt'
+[0.507s] writing manifest file '../../build/LED/LED.egg-info/SOURCES.txt'
+[0.507s] running build
+[0.507s] running build_py
+[0.507s] creating /ly-rover_ROS2_humble/ros2_ws/build/LED/build
+[0.507s] creating /ly-rover_ROS2_humble/ros2_ws/build/LED/build/lib
+[0.507s] creating /ly-rover_ROS2_humble/ros2_ws/build/LED/build/lib/LED
+[0.508s] copying LED/__init__.py -> /ly-rover_ROS2_humble/ros2_ws/build/LED/build/lib/LED
+[0.508s] copying LED/led.py -> /ly-rover_ROS2_humble/ros2_ws/build/LED/build/lib/LED
+[0.508s] running install
+[0.508s] running install_lib
+[0.508s] creating /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages/LED
+[0.508s] copying /ly-rover_ROS2_humble/ros2_ws/build/LED/build/lib/LED/__init__.py -> /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages/LED
+[0.508s] copying /ly-rover_ROS2_humble/ros2_ws/build/LED/build/lib/LED/led.py -> /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages/LED
+[0.509s] byte-compiling /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages/LED/__init__.py to __init__.cpython-310.pyc
+[0.509s] byte-compiling /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages/LED/led.py to led.cpython-310.pyc
+[0.509s] running install_data
+[0.509s] creating /ly-rover_ROS2_humble/ros2_ws/install/LED/share/ament_index
+[0.509s] creating /ly-rover_ROS2_humble/ros2_ws/install/LED/share/ament_index/resource_index
+[0.509s] creating /ly-rover_ROS2_humble/ros2_ws/install/LED/share/ament_index/resource_index/packages
+[0.509s] copying resource/LED -> /ly-rover_ROS2_humble/ros2_ws/install/LED/share/ament_index/resource_index/packages
+[0.510s] copying package.xml -> /ly-rover_ROS2_humble/ros2_ws/install/LED/share/LED
+[0.510s] running install_egg_info
+[0.510s] Copying ../../build/LED/LED.egg-info to /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages/LED-0.0.0-py3.10.egg-info
+[0.511s] running install_scripts
+[0.526s] Installing led script to /ly-rover_ROS2_humble/ros2_ws/install/LED/lib/LED
+[0.526s] writing list of installed files to '/ly-rover_ROS2_humble/ros2_ws/build/LED/install.log'
+[0.540s] Invoked command in '/ly-rover_ROS2_humble/ros2_ws/src/LED' returned '0': PYTHONPATH=/ly-rover_ROS2_humble/ros2_ws/build/LED/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ly-rover_ROS2_humble/ros2_ws/install/LED/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/LED build --build-base /ly-rover_ROS2_humble/ros2_ws/build/LED/build install --record /ly-rover_ROS2_humble/ros2_ws/build/LED/install.log --single-version-externally-managed install_data
