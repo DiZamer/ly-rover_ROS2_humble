@@ -5,7 +5,7 @@ from rclpy.node import Node
 
 class led(Node):
     def __init__(self):
-        super.__init__('led')
+        super().__init__('led')
         GPIO.setmode(GPIO.BOARD)
         GPIO.setup(12, GPIO.OUT, initial=GPIO.LOW)
         self.timer_on = self.create_timer(1, self.on)
@@ -21,15 +21,18 @@ class led(Node):
         self.timer_off = self.create_timer(1, self.off)
         self.start_timer.destroy()
 
-    def __del__(self):
-        GPIO.output(12, GPIO.LOW)
-
 def main(args=None):
     rclpy.init(args=args)
     node = led()
-    rclpy.spin(node)
-    node.destroy_node()
-    rclpy.shutdown()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        GPIO.output(12, GPIO.LOW) 
+        GPIO.cleanup() 
+        node.destroy_node()
+        rclpy.shutdown()
 
 if __name__ == '__main__':
     main()
